@@ -53,7 +53,7 @@ const KX=Math.floor((W-43)/2),MKX=Math.floor((W-21)/2);
 
 function scrBoot(){const s=new Screen(1);drawArt(s,KEEP,KX,0);drawStars(s);drawBigC(s,13,"CASTALIA DOS",14);
   s.center(19,"386SX Edition   -   1.0  \"Tombatossals\"",15);s.center(20,"a Tombatossals Softworks product",7);
-  s.center(21,"Dave Abellan  ·  Claudio di Castello",8);s.center(22,"profile: XMS",8);s.center(23,"the fortress holds",8);return s;}
+  s.center(21,"Dave Abellan",8);s.center(22,"profile: XMS",8);s.center(23,"the fortress holds",8);return s;}
 function scrRescue(){const s=new Screen(1);drawArt(s,KEEP,KX,0);drawStars(s);drawBigC(s,12,"CASTALIA DOS",14);
   const bx=8,by=17,bw=W-16;s.box(bx,by,bw,7,15,1,false);s.puts(bx+2,by," Rescue & Install Disk ",14,1);
   s.puts(bx+3,by+1,"SETUP     install CASTALIA DOS to the hard disk",7,1);
@@ -94,13 +94,12 @@ function scrAbout(){const s=scrMenu();const w=68,h=19,x=Math.floor((W-w)/2),y=Ma
   s.puts(x+3,y+5,"Presents MS-DOS 6.22-compatible behavior.",0,7);
   s.puts(x+3,y+7,"A Tombatossals Softworks product.",1,7);
   s.puts(x+3,y+8,"Created by",8,7);s.puts(x+16,y+8,"Dave Abellan",0,7);
-  s.puts(x+16,y+9,"Claudio di Castello",0,7);
   s.puts(x+3,y+12,"Built on FreeDOS (GPLv2+) and other free/open software.",0,7);
   s.puts(x+3,y+13,"Castalia code & branding: MIT.  FreeDOS: GPLv2+ (third_party).",0,7);
   s.puts(x+3,y+15,"(C) 2026 Tombatossals Softworks.",0,7);
   s.puts(x+3,y+17,"Press C for the credits roll  -  any other key returns.",8,7);return s;}
 /* Representative frame of the animated credits roll (offset 0: wordmark on
- * top, the studio line and both creators climbing beneath it). */
+ * top, the studio line and the creator climbing beneath it). */
 function scrCredits(){const s=new Screen(1);
   const stx=[6,15,27,52,66,74],sty=[1,2,1,2,1,2];
   for(let i=0;i<stx.length;i++)s.put(stx[i],sty[i],'·',i===0?15:8,1);
@@ -109,8 +108,7 @@ function scrCredits(){const s=new Screen(1);
   s.center(11,"a Tombatossals Softworks production",7,1);
   s.center(14,"Created by",14,1);
   s.center(16,"Dave Abellan",15,1);s.center(17,"creator & programmer",8,1);
-  s.center(19,"Claudio di Castello",15,1);s.center(20,"systems, tools & design",8,1);
-  s.center(23,"Built on the shoulders of",14,1);
+  s.center(20,"Built on the shoulders of",14,1);
   s.center(24,"Press any key to return to the keep.",8,1);return s;}
 
 /* logo compositions on a smaller canvas */

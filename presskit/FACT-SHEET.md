@@ -8,7 +8,7 @@
 | **Category** | DOS-compatible operating environment (retro-computing / DOS gaming) |
 | **Studio / publisher** | Tombatossals Softworks |
 | **Developer** | The Castalia DOS Project (repo owner `davabe`) |
-| **Created by** | Dave Abellan (creator & programmer) · Claudio di Castello |
+| **Created by** | Dave Abellan (creator & programmer) |
 | **Press contact** | hello@tombatossalssoftworks.com |
 | **Foundation** | FreeDOS kernel + FreeCOM shell; built with Open Watcom |
 | **Original work** | Castalia tools, menus, installer, boot profiles, branding, docs |

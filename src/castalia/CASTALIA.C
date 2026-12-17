@@ -598,20 +598,18 @@ static void credits_roll(void)
         { 11, "Created by",                               A_TITLE,  0 },
         { 13, "Dave Abellan",             UI_ATTR(C_WHITE, C_BLUE),  0 },
         { 14, "creator & programmer",                     A_HINT,   0 },
-        { 16, "Claudio di Castello",      UI_ATTR(C_WHITE, C_BLUE),  0 },
-        { 17, "systems, tools & design",                  A_HINT,   0 },
-        { 20, "Built on the shoulders of",                A_TITLE,  0 },
-        { 22, "FreeDOS  -  the free DOS kernel & shell",
+        { 17, "Built on the shoulders of",                A_TITLE,  0 },
+        { 19, "FreeDOS  -  the free DOS kernel & shell",
                                           UI_ATTR(C_LGRAY, C_BLUE),  0 },
-        { 23, "Open Watcom  -  the C compiler & linker",
+        { 20, "Open Watcom  -  the C compiler & linker",
                                           UI_ATTR(C_LGRAY, C_BLUE),  0 },
-        { 24, "CP437 VGA text - the mode we grew up on",
+        { 21, "CP437 VGA text - the mode we grew up on",
                                           UI_ATTR(C_LGRAY, C_BLUE),  0 },
-        { 27, "For everyone keeping the old machines alive.",
+        { 24, "For everyone keeping the old machines alive.",
                                           UI_ATTR(C_LGRAY, C_BLUE),  0 },
-        { 30, "GRACIAS",                                  0,        1 },
-        { 36, "the fortress holds",                       A_HINT,   0 },
-        { 38, "(C) 2026 Tombatossals Softworks",          A_HINT,   0 }
+        { 27, "GRACIAS",                                  0,        1 },
+        { 33, "the fortress holds",                       A_HINT,   0 },
+        { 35, "(C) 2026 Tombatossals Softworks",          A_HINT,   0 }
     };
     int n = (int)(sizeof(roll) / sizeof(roll[0]));
     long offset = -(long)CR_H;
@@ -688,7 +686,6 @@ static void about_screen(void)
     ui_puts(x + 3, y + 7, "A Tombatossals Softworks product.", accent);
     ui_puts(x + 3,  y + 8, "Created by", dim);
     ui_puts(x + 16, y + 8, "Dave Abellan", body);
-    ui_puts(x + 16, y + 9, "Claudio di Castello", body);
 
     ui_puts(x + 3, y + 12,
             "Built on FreeDOS (GPLv2+) and other free/open software.", body);

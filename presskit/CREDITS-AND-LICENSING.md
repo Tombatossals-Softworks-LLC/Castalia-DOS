@@ -49,7 +49,7 @@ claim of origin or a use of Microsoft's marks.
 - **Tombatossals Softworks / The Castalia DOS Project** — original tools,
   installer, boot profiles, branding, documentation, and this press kit.
   (Repository owner: `davabe`.)
-  - **Created by:** Dave Abellan (creator & programmer) and Claudio di Castello.
+  - **Created by:** Dave Abellan (creator & programmer).
 - **The FreeDOS Project** (Jim Hall and contributors) — the kernel and shell
   CASTALIA DOS builds on.
 - **Open Watcom contributors** — the 16-bit C compiler and linker used to build

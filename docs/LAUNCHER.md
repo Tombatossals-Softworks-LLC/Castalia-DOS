@@ -304,7 +304,7 @@ legible, and comfortable on a 16-colour VGA text screen. See
   help system (see [`HELP.md`](HELP.md)).
 - **About / Credits** — `F1` (or Help, uninstalled) opens the About panel;
   pressing **C** there rolls the animated **credits** — a demoscene-style
-  scroll of the wordmark, the studio, and both creators over a starfield.
+  scroll of the wordmark, the studio, and the creator over a starfield.
   It is also reachable directly with `CASTALIA /CREDITS` (and `CASTALIA /VER`
   still prints the one-line version).
 - **Exit to Command Line** — returns errorlevel 0; the loop ends at the prompt.
