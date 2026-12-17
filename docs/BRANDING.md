@@ -271,8 +271,8 @@ Notes:
   quiet copy.
 - **Credits at the gate.** Under the lit wordmark the animated `BANNER.EXE`
   shows the edition/version line, the studio line *a Tombatossals Softworks
-  product* (light gray), and a quiet one-line creators credit — *Dave Abellan
-  · Claudio di Castello* — in dim gray, above the
+  product* (light gray), and a quiet one-line creator credit — *Dave
+  Abellan* — in dim gray, above the
   boot profile and the *the fortress holds* sign-off. The full authorship
   block still lives on the About screen (§23.5); this is its understated boot
   form, so the machine credits its makers the moment it wakes.
@@ -294,7 +294,6 @@ Drawn in a centered gray panel (`0x70`) with a white title bar (`0x1F`).
 │                                                                  │
 │   A Tombatossals Softworks product.                              │
 │   Created by   Dave Abellan                                      │
-│               Claudio di Castello                                │
 │                                                                  │
 │   Built on FreeDOS (GPLv2+) and other free/open software.        │
 │   Castalia code & branding: MIT.  FreeDOS: GPLv2+ (third_party). │
@@ -305,13 +304,13 @@ Drawn in a centered gray panel (`0x70`) with a white title bar (`0x1F`).
 └──────────────────────────────────────────────────────────────────┘
 ```
 
-The About screen names the studio (**Tombatossals Softworks**) and the creators
-— Dave Abellan and Claudio di Castello — so the product
+The About screen names the studio (**Tombatossals Softworks**) and its creator,
+Dave Abellan, so the product
 carries a clear, professional authorship line. The FreeDOS/GPL attribution
 stays on this screen too (see §23.11 and `docs/LICENSE-STRATEGY.md`).
 
 Pressing **C** on the About panel rolls the **credits** — a demoscene-style
-scroll of the wordmark, the studio, and both creators (with their roles)
+scroll of the wordmark, the studio, and the creator
 over a twinkling starfield, ending on a warm *GRACIAS*. It is skippable with any
 key and is also reachable straight from the command line with `CASTALIA
 /CREDITS`, which makes it easy to show at a demo or capture for the press.

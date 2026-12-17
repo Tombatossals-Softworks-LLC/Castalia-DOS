@@ -137,9 +137,8 @@ static void banner_boot(int quick)
               UI_ATTR(C_WHITE, C_BLUE));
     ui_center(20, "a Tombatossals Softworks product",
               UI_ATTR(C_LGRAY, C_BLUE));
-    /* The people who built it, credited quietly under the studio line -
-     * the CP437 dot (0xFA) separates the names. */
-    ui_center(21, "Dave Abellan  \xFA  Claudio di Castello", A_HINT);
+    /* Who built it, credited quietly under the studio line. */
+    ui_center(21, "Dave Abellan", A_HINT);
     if (env != NULL && env[0] != '\0') {
         /* The environment is the user's: bound it to the buffer. */
         sprintf(buf, "profile: %.40s", env);
